@@ -1,0 +1,501 @@
+date,day,meal,main_dish,side_dish,students_present,food_prepared_kg,food_consumed_kg,food_wasted_kg,waste_percentage,feedback_rating,is_weekend,special_day,cost_loss
+2024-03-01,Friday,Breakfast,Poori,Coffee,144,72.94,61.97,10.97,15.03,4,No,No,723.7
+2024-03-01,Friday,Lunch,White Rice,Raitha,153,69.29,49.48,19.81,28.59,5,No,No,1440.97
+2024-03-01,Friday,Dinner,Idly,Kurma,162,53.69,44.63,9.06,16.88,5,No,No,829.2
+2024-03-02,Saturday,Breakfast,Pongal,Coffee,189,56.49,45.98,10.51,18.6,4,Yes,No,871.4
+2024-03-02,Saturday,Lunch,Chicken Biryani,Raitha,132,78.7,68.47,10.22,12.99,2,Yes,No,1195.59
+2024-03-02,Saturday,Dinner,Idly,Gravy,138,40.72,30.85,9.87,24.23,5,Yes,No,664.14
+2024-03-03,Sunday,Breakfast,Bread & Jam,Coffee,137,41.55,38.53,3.02,7.27,5,Yes,No,317.99
+2024-03-03,Sunday,Lunch,White Rice,Kurma,133,48.32,45.54,2.78,5.76,3,Yes,No,232.99
+2024-03-03,Sunday,Dinner,Idly,Gravy,177,54.69,46.09,8.61,15.74,5,Yes,No,684.53
+2024-03-04,Monday,Breakfast,Bread & Jam,Coffee,211,64.29,54.43,9.86,15.33,2,No,No,912.27
+2024-03-04,Monday,Lunch,White Rice,Raitha,194,40.7,32.8,7.9,19.41,2,No,No,476.77
+2024-03-04,Monday,Dinner,Dosa,Sambar,210,72.01,64.63,7.38,10.25,4,No,No,601.36
+2024-03-05,Tuesday,Breakfast,Idli,Coffee,157,78.84,67.47,11.37,14.42,3,No,No,934.9
+2024-03-05,Tuesday,Lunch,White Rice,Raitha,173,68.69,63.32,5.37,7.82,2,No,No,635.44
+2024-03-05,Tuesday,Dinner,Dosa,Kurma,134,65.26,58.26,7.0,10.73,4,No,No,718.42
+2024-03-06,Wednesday,Breakfast,Pongal,Coffee,171,59.77,44.85,14.92,24.96,5,No,No,1176.36
+2024-03-06,Wednesday,Lunch,White Rice,Kurma,152,67.2,56.11,11.09,16.5,2,No,No,716.65
+2024-03-06,Wednesday,Dinner,Dosa,Sambar,215,79.62,68.16,11.46,14.39,3,No,No,1286.63
+2024-03-07,Thursday,Breakfast,Poori,Coffee,173,58.74,54.09,4.65,7.92,5,No,No,529.15
+2024-03-07,Thursday,Lunch,White Rice,Sambar,130,50.26,40.55,9.71,19.32,5,No,No,760.23
+2024-03-07,Thursday,Dinner,Dosa,Kurma,191,49.99,36.49,13.5,27.0,5,No,No,946.34
+2024-03-08,Friday,Breakfast,Idli,Coffee,181,56.36,53.15,3.22,5.71,5,No,No,327.3
+2024-03-08,Friday,Lunch,Mushroom Biryani,Raitha,185,41.66,35.51,6.15,14.76,3,No,No,381.16
+2024-03-08,Friday,Dinner,Chapathi,Kurma,148,70.63,58.82,11.81,16.73,3,No,Yes,880.44
+2024-03-09,Saturday,Breakfast,Poori,Coffee,184,74.27,56.4,17.87,24.06,4,Yes,No,1576.4
+2024-03-09,Saturday,Lunch,Chicken Biryani,Raitha,215,64.11,46.32,17.79,27.74,2,Yes,No,1609.48
+2024-03-09,Saturday,Dinner,Rice,Sambar,149,54.67,41.28,13.39,24.49,3,Yes,No,985.4
+2024-03-10,Sunday,Breakfast,Poori,Coffee,162,57.89,48.02,9.87,17.06,5,Yes,No,794.5
+2024-03-10,Sunday,Lunch,White Rice,Kurma,171,51.61,44.64,6.97,13.5,3,Yes,Yes,634.0
+2024-03-10,Sunday,Dinner,Chapathi,Gravy,130,44.19,40.84,3.34,7.57,2,Yes,Yes,238.57
+2024-03-11,Monday,Breakfast,Idli,Coffee,148,72.67,67.17,5.5,7.57,5,No,No,623.26
+2024-03-11,Monday,Lunch,Chicken Biryani,Raitha,201,75.34,65.34,10.0,13.28,3,No,No,660.99
+2024-03-11,Monday,Dinner,Dosa,Kurma,147,47.24,39.55,7.69,16.28,3,No,No,920.35
+2024-03-12,Tuesday,Breakfast,Poori,Coffee,162,40.81,33.61,7.2,17.65,5,No,No,713.1
+2024-03-12,Tuesday,Lunch,Mushroom Biryani,Raitha,146,53.86,45.01,8.85,16.44,4,No,No,672.06
+2024-03-12,Tuesday,Dinner,Rice,Sambar,183,80.77,65.31,15.46,19.14,2,No,No,1462.77
+2024-03-13,Wednesday,Breakfast,Idli,Coffee,198,50.36,41.54,8.82,17.52,5,No,No,871.07
+2024-03-13,Wednesday,Lunch,White Rice,Dalcha,159,82.93,77.02,5.91,7.13,4,No,No,692.72
+2024-03-13,Wednesday,Dinner,Rice,Kurma,175,83.5,78.57,4.93,5.91,2,No,No,386.57
+2024-03-14,Thursday,Breakfast,Idli,Coffee,196,47.63,39.97,7.66,16.08,4,No,No,886.85
+2024-03-14,Thursday,Lunch,White Rice,Rasam,161,70.2,55.44,14.77,21.03,4,No,No,1663.28
+2024-03-14,Thursday,Dinner,Chapathi,Chutney,162,46.15,40.48,5.67,12.28,4,No,No,615.08
+2024-03-15,Friday,Breakfast,Dosa,Coffee,179,79.02,73.35,5.66,7.17,3,No,No,553.3
+2024-03-15,Friday,Lunch,White Rice,Kurma,145,42.28,38.97,3.31,7.83,4,No,No,217.45
+2024-03-15,Friday,Dinner,Dosa,Kurma,187,64.42,49.71,14.71,22.84,3,No,Yes,1103.55
+2024-03-16,Saturday,Breakfast,Pongal,Coffee,199,53.65,44.76,8.89,16.57,2,Yes,No,944.21
+2024-03-16,Saturday,Lunch,White Rice,Raitha,197,77.89,58.31,19.58,25.14,3,Yes,No,1923.87
+2024-03-16,Saturday,Dinner,Idly,Chutney,142,83.63,73.48,10.15,12.14,4,Yes,No,773.82
+2024-03-17,Sunday,Breakfast,Poori,Coffee,187,43.53,30.75,12.78,29.37,2,Yes,No,1095.51
+2024-03-17,Sunday,Lunch,White Rice,Sambar,187,81.18,65.81,15.38,18.94,5,Yes,No,1581.96
+2024-03-17,Sunday,Dinner,Rice,Kurma,130,82.97,73.38,9.59,11.55,4,Yes,No,994.95
+2024-03-18,Monday,Breakfast,Dosa,Coffee,205,65.47,48.43,17.04,26.03,3,No,No,1141.39
+2024-03-18,Monday,Lunch,White Rice,Sambar,191,71.66,58.66,13.0,18.15,3,No,No,1409.83
+2024-03-18,Monday,Dinner,Idly,Kurma,152,42.16,39.52,2.64,6.27,5,No,No,218.08
+2024-03-19,Tuesday,Breakfast,Pongal,Coffee,148,62.64,57.26,5.38,8.59,2,No,No,521.55
+2024-03-19,Tuesday,Lunch,Chicken Biryani,Raitha,131,41.19,34.87,6.33,15.36,4,No,No,636.53
+2024-03-19,Tuesday,Dinner,Dosa,Chutney,162,60.62,50.7,9.92,16.36,2,No,No,1083.23
+2024-03-20,Wednesday,Breakfast,Pongal,Coffee,172,48.81,35.01,13.8,28.27,4,No,No,860.06
+2024-03-20,Wednesday,Lunch,White Rice,Sambar,219,54.35,49.53,4.83,8.88,3,No,No,365.02
+2024-03-20,Wednesday,Dinner,Idly,Gravy,204,79.49,70.25,9.24,11.62,2,No,Yes,858.09
+2024-03-21,Thursday,Breakfast,Bread & Jam,Coffee,202,65.58,55.35,10.23,15.6,4,No,No,842.33
+2024-03-21,Thursday,Lunch,Mushroom Biryani,Raitha,153,79.02,66.41,12.61,15.95,5,No,No,1324.33
+2024-03-21,Thursday,Dinner,Chapathi,Sambar,159,80.61,66.61,14.0,17.37,5,No,No,1090.15
+2024-03-22,Friday,Breakfast,Dosa,Coffee,178,42.41,39.85,2.56,6.04,4,No,No,202.64
+2024-03-22,Friday,Lunch,Chicken Biryani,Raitha,181,65.8,56.46,9.35,14.2,2,No,No,898.68
+2024-03-22,Friday,Dinner,Idly,Sambar,214,73.86,66.32,7.54,10.21,2,No,No,873.69
+2024-03-23,Saturday,Breakfast,Pongal,Coffee,168,84.82,60.56,24.26,28.6,4,Yes,Yes,1966.42
+2024-03-23,Saturday,Lunch,White Rice,Dalcha,138,74.27,63.47,10.8,14.54,2,Yes,No,924.27
+2024-03-23,Saturday,Dinner,Parota,Kurma,179,80.14,59.03,21.1,26.33,2,Yes,No,2515.51
+2024-03-24,Sunday,Breakfast,Bread & Jam,Coffee,194,79.62,60.44,19.17,24.08,4,Yes,Yes,2017.14
+2024-03-24,Sunday,Lunch,White Rice,Kootu,190,57.01,49.96,7.05,12.37,3,Yes,Yes,470.28
+2024-03-24,Sunday,Dinner,Dosa,Kurma,142,58.23,49.08,9.15,15.71,5,Yes,No,613.55
+2024-03-25,Monday,Breakfast,Idli,Coffee,168,73.57,62.23,11.34,15.42,3,No,No,1005.59
+2024-03-25,Monday,Lunch,White Rice,Sambar,167,59.64,53.7,5.93,9.95,2,No,Yes,371.29
+2024-03-25,Monday,Dinner,Rice,Chutney,214,84.68,60.84,23.84,28.16,4,No,No,1538.48
+2024-03-26,Tuesday,Breakfast,Idli,Coffee,178,71.31,58.02,13.29,18.64,2,No,No,1103.71
+2024-03-26,Tuesday,Lunch,Mushroom Biryani,Raitha,204,52.64,49.36,3.28,6.24,5,No,No,218.13
+2024-03-26,Tuesday,Dinner,Rice,Chutney,165,60.87,47.98,12.88,21.17,3,No,No,1051.53
+2024-03-27,Wednesday,Breakfast,Poori,Coffee,193,60.4,42.77,17.63,29.19,2,No,No,1918.72
+2024-03-27,Wednesday,Lunch,White Rice,Raitha,142,80.99,73.35,7.64,9.44,3,No,No,725.07
+2024-03-27,Wednesday,Dinner,Chapathi,Gravy,139,81.97,75.13,6.84,8.35,2,No,No,579.47
+2024-03-28,Thursday,Breakfast,Upma,Coffee,194,61.62,58.31,3.31,5.37,4,No,No,274.04
+2024-03-28,Thursday,Lunch,Chicken Biryani,Raitha,156,65.61,46.97,18.64,28.41,2,No,No,1424.24
+2024-03-28,Thursday,Dinner,Idly,Kurma,198,84.99,80.67,4.32,5.08,2,No,No,447.5
+2024-03-29,Friday,Breakfast,Pongal,Coffee,203,57.0,43.34,13.67,23.97,2,No,No,1602.16
+2024-03-29,Friday,Lunch,White Rice,Kurma,194,70.23,60.01,10.22,14.55,5,No,No,626.54
+2024-03-29,Friday,Dinner,Parota,Gravy,183,74.75,62.05,12.71,17.0,5,No,No,1500.21
+2024-03-30,Saturday,Breakfast,Upma,Coffee,186,66.55,54.57,11.98,18.0,4,Yes,No,1164.47
+2024-03-30,Saturday,Lunch,Mushroom Biryani,Raitha,180,80.64,68.89,11.75,14.57,3,Yes,No,1120.72
+2024-03-30,Saturday,Dinner,Dosa,Sambar,192,72.69,60.83,11.86,16.31,2,Yes,No,993.63
+2024-03-31,Sunday,Breakfast,Pongal,Coffee,180,71.39,64.19,7.2,10.09,3,Yes,Yes,644.81
+2024-03-31,Sunday,Lunch,White Rice,Raitha,163,67.94,53.46,14.48,21.31,3,Yes,No,1077.47
+2024-03-31,Sunday,Dinner,Dosa,Sambar,152,45.76,33.77,11.99,26.2,3,Yes,No,849.0
+2024-04-01,Monday,Breakfast,Poori,Coffee,185,58.52,53.76,4.77,8.14,4,No,No,335.17
+2024-04-01,Monday,Lunch,White Rice,Kootu,150,47.6,36.64,10.97,23.04,2,No,No,1018.92
+2024-04-01,Monday,Dinner,Rice,Kurma,141,49.29,38.99,10.3,20.89,3,No,No,816.52
+2024-04-02,Tuesday,Breakfast,Pongal,Coffee,176,68.26,49.17,19.08,27.96,3,No,No,1576.84
+2024-04-02,Tuesday,Lunch,White Rice,Dalcha,130,43.8,37.2,6.6,15.07,5,No,No,542.73
+2024-04-02,Tuesday,Dinner,Parota,Chutney,216,63.91,56.25,7.66,11.99,3,No,No,575.66
+2024-04-03,Wednesday,Breakfast,Dosa,Coffee,152,63.03,52.5,10.52,16.7,2,No,Yes,855.02
+2024-04-03,Wednesday,Lunch,White Rice,Sambar,157,40.9,31.93,8.98,21.95,4,No,No,827.0
+2024-04-03,Wednesday,Dinner,Chapathi,Kurma,142,66.71,58.02,8.69,13.02,4,No,No,771.23
+2024-04-04,Thursday,Breakfast,Poori,Coffee,215,66.41,58.86,7.55,11.36,2,No,No,624.3
+2024-04-04,Thursday,Lunch,White Rice,Dalcha,155,67.34,51.25,16.09,23.89,4,No,Yes,1550.05
+2024-04-04,Thursday,Dinner,Chapathi,Kurma,151,50.14,39.68,10.46,20.87,5,No,No,744.85
+2024-04-05,Friday,Breakfast,Dosa,Coffee,189,60.58,47.48,13.1,21.63,5,No,No,1080.76
+2024-04-05,Friday,Lunch,White Rice,Rasam,160,59.2,43.74,15.46,26.11,4,No,No,1581.88
+2024-04-05,Friday,Dinner,Rice,Raitha,155,73.21,63.64,9.57,13.07,3,No,No,1474.42
+2024-04-06,Saturday,Breakfast,Idly,Coffee,184,40.7,38.66,2.04,5.0,3,Yes,No,169.68
+2024-04-06,Saturday,Lunch,White Rice,Dalcha,140,66.75,61.16,5.59,8.37,2,Yes,No,577.26
+2024-04-06,Saturday,Dinner,Dosa,Kootu,208,61.99,53.03,8.96,14.46,2,Yes,No,894.96
+2024-04-07,Sunday,Breakfast,Dosa,Coffee,168,63.46,59.7,3.76,5.93,4,Yes,No,383.69
+2024-04-07,Sunday,Lunch,Rice,Rasam,151,58.41,52.39,6.02,10.31,5,Yes,No,938.4
+2024-04-07,Sunday,Dinner,Chapathi,Gravy,167,49.84,40.23,9.61,19.29,2,Yes,No,1174.93
+2024-04-08,Monday,Breakfast,Idly,Coffee,183,40.7,38.02,2.68,6.58,4,No,No,419.02
+2024-04-08,Monday,Lunch,Chapathi,Kootu,185,64.79,54.83,9.96,15.38,3,No,No,1175.21
+2024-04-08,Monday,Dinner,Chapathi,Raitha,130,54.78,47.61,7.17,13.09,4,No,No,820.22
+2024-04-09,Tuesday,Breakfast,Upma,Coffee,186,41.85,33.83,8.02,19.16,3,No,No,1071.65
+2024-04-09,Tuesday,Lunch,Chapathi,Dalcha,149,70.85,54.81,16.04,22.64,4,No,No,2168.67
+2024-04-09,Tuesday,Dinner,Chicken Biryani,Raitha,145,60.77,49.74,11.03,18.15,4,No,No,1094.49
+2024-04-10,Wednesday,Breakfast,Idly,Coffee,169,60.04,55.07,4.97,8.27,2,No,No,781.81
+2024-04-10,Wednesday,Lunch,Parota,Gravy,187,81.11,68.41,12.7,15.66,4,No,No,2116.43
+2024-04-10,Wednesday,Dinner,Chapathi,Gravy,178,55.87,45.62,10.25,18.34,5,No,No,1284.75
+2024-04-11,Thursday,Breakfast,Dosa,Chutney,178,80.22,76.21,4.01,5.0,4,No,No,404.81
+2024-04-11,Thursday,Lunch,White Rice,Dalcha,168,58.3,48.56,9.74,16.7,1,No,No,1691.5
+2024-04-11,Thursday,Dinner,Rice,Kootu,162,70.5,52.54,17.96,25.48,3,No,No,2577.22
+2024-04-12,Friday,Breakfast,Dosa,Chutney,163,56.39,43.04,13.35,23.67,4,No,No,1685.12
+2024-04-12,Friday,Lunch,Rice,Rasam,153,69.5,57.87,11.63,16.73,4,No,No,1730.73
+2024-04-12,Friday,Dinner,Chicken Biryani,Gravy,148,60.5,52.32,8.18,13.52,2,No,No,919.66
+2024-04-13,Saturday,Breakfast,Upma,Sambar,185,65.19,55.59,9.6,14.73,3,Yes,No,1540.84
+2024-04-13,Saturday,Lunch,Chapathi,Kurma,130,56.63,49.86,6.77,11.95,3,Yes,No,586.41
+2024-04-13,Saturday,Dinner,Parota,Kootu,163,71.19,52.62,18.57,26.09,4,Yes,No,2702.75
+2024-04-14,Sunday,Breakfast,Bread & Jam,Chutney,184,61.32,58.25,3.07,5.0,4,Yes,No,326.92
+2024-04-14,Sunday,Lunch,Chapathi,Rasam,168,84.99,74.03,10.96,12.9,4,Yes,No,1492.06
+2024-04-14,Sunday,Dinner,Rice,Dalcha,167,48.22,37.93,10.29,21.34,4,Yes,No,1424.74
+2024-04-15,Monday,Breakfast,Pongal,Chutney,194,51.69,37.54,14.15,27.38,2,No,No,2543.22
+2024-04-15,Monday,Lunch,White Rice,Kootu,181,84.99,76.62,8.37,9.85,3,No,No,1082.67
+2024-04-15,Monday,Dinner,Dosa,Gravy,170,57.93,54.38,3.55,6.12,3,No,No,322.93
+2024-04-16,Tuesday,Breakfast,Idly,Sambar,158,67.64,61.09,6.55,9.69,5,No,No,800.51
+2024-04-16,Tuesday,Lunch,Parota,Dalcha,146,57.99,45.66,12.33,21.26,2,No,No,1456.94
+2024-04-16,Tuesday,Dinner,Rice,Raitha,174,84.37,79.52,4.85,5.75,4,No,No,509.94
+2024-04-17,Wednesday,Breakfast,Dosa,Chutney,184,71.19,66.01,5.18,7.27,2,No,No,473.74
+2024-04-17,Wednesday,Lunch,Chapathi,Sambar,180,66.52,54.75,11.77,17.7,4,No,No,1341.99
+2024-04-17,Wednesday,Dinner,Chicken Biryani,Kootu,149,68.68,56.39,12.29,17.9,3,No,No,1177.58
+2024-04-18,Thursday,Breakfast,Pongal,Chutney,216,67.64,62.49,5.15,7.62,4,No,No,547.65
+2024-04-18,Thursday,Lunch,Chapathi,Kootu,141,73.27,56.09,17.18,23.45,2,No,No,2942.29
+2024-04-18,Thursday,Dinner,Rice,Gravy,194,71.31,56.13,15.18,21.29,5,No,No,2184.33
+2024-04-19,Friday,Breakfast,Poori,Chutney,174,53.49,48.18,5.31,9.92,3,No,No,829.69
+2024-04-19,Friday,Lunch,White Rice,Raitha,164,67.12,55.13,11.99,17.87,4,No,No,1347.86
+2024-04-19,Friday,Dinner,Chapathi,Gravy,168,84.99,72.8,12.19,14.34,5,No,No,2107.77
+2024-04-20,Saturday,Breakfast,Idly,Coffee,191,52.3,48.88,3.42,6.54,4,Yes,No,573.88
+2024-04-20,Saturday,Lunch,White Rice,Kootu,160,72.26,59.9,12.36,17.11,3,Yes,No,1893.44
+2024-04-20,Saturday,Dinner,Mushroom Biryani,Gravy,144,43.17,38.34,4.83,11.18,4,Yes,No,643.7
+2024-04-21,Sunday,Breakfast,Pongal,Sambar,183,47.82,40.16,7.66,16.01,4,Yes,No,1338.09
+2024-04-21,Sunday,Lunch,Parota,Kurma,144,64.54,55.19,9.35,14.48,2,Yes,No,1241.37
+2024-04-21,Sunday,Dinner,Dosa,Kootu,177,73.47,58.07,15.4,20.96,4,Yes,No,2662.53
+2024-04-22,Monday,Breakfast,Idli,Sambar,152,51.37,40.78,10.59,20.62,4,No,No,1177.31
+2024-04-22,Monday,Lunch,Parota,Raitha,179,84.99,68.22,16.77,19.73,4,No,No,2850.25
+2024-04-22,Monday,Dinner,Chicken Biryani,Sambar,194,74.8,64.32,10.48,14.01,4,No,No,1098.21
+2024-04-23,Tuesday,Breakfast,Bread & Jam,Coffee,164,59.45,52.91,6.54,11.0,4,No,Yes,885.46
+2024-04-23,Tuesday,Lunch,White Rice,Kurma,219,40.7,33.19,7.51,18.46,2,No,Yes,654.12
+2024-04-23,Tuesday,Dinner,Chicken Biryani,Sambar,155,81.19,69.47,11.72,14.44,2,No,Yes,1016.59
+2024-04-24,Wednesday,Breakfast,Chapathi,Coffee,165,70.01,62.22,7.79,11.13,4,No,No,808.61
+2024-04-24,Wednesday,Lunch,Parota,Kurma,167,53.45,37.59,15.86,29.68,4,No,No,2124.03
+2024-04-24,Wednesday,Dinner,Parota,Gravy,130,68.01,59.98,8.03,11.8,4,No,No,1272.45
+2024-04-25,Thursday,Breakfast,Idli,Sambar,163,60.85,48.35,12.5,20.54,4,No,No,1823.73
+2024-04-25,Thursday,Lunch,White Rice,Rasam,135,57.82,50.24,7.58,13.11,3,No,No,918.02
+2024-04-25,Thursday,Dinner,Dosa,Raitha,216,71.2,65.53,5.67,7.97,4,No,No,824.11
+2024-04-26,Friday,Breakfast,Idly,Coffee,219,74.08,70.29,3.79,5.12,3,No,No,579.19
+2024-04-26,Friday,Lunch,Parota,Kurma,199,52.67,42.7,9.97,18.92,4,No,No,988.62
+2024-04-26,Friday,Dinner,Chapathi,Dalcha,142,64.42,61.2,3.22,5.0,2,No,No,393.45
+2024-04-27,Saturday,Breakfast,Chapathi,Chutney,174,47.79,34.82,12.97,27.13,2,Yes,No,2235.08
+2024-04-27,Saturday,Lunch,White Rice,Raitha,155,64.23,49.3,14.93,23.24,2,Yes,No,1340.58
+2024-04-27,Saturday,Dinner,Mushroom Biryani,Gravy,200,65.44,60.37,5.07,7.75,4,Yes,No,875.27
+2024-04-28,Sunday,Breakfast,Upma,Coffee,183,55.26,46.84,8.42,15.23,3,Yes,No,1078.9
+2024-04-28,Sunday,Lunch,White Rice,Sambar,169,71.55,54.27,17.28,24.15,2,Yes,No,1666.89
+2024-04-28,Sunday,Dinner,Parota,Sambar,219,40.7,35.38,5.32,13.06,4,Yes,No,566.69
+2024-04-29,Monday,Breakfast,Chapathi,Coffee,184,55.0,46.69,8.31,15.11,3,No,No,1460.33
+2024-04-29,Monday,Lunch,Rice,Raitha,151,74.13,60.51,13.62,18.37,3,No,No,1348.24
+2024-04-29,Monday,Dinner,Rice,Raitha,192,69.77,54.96,14.81,21.23,4,No,No,2042.57
+2024-04-30,Tuesday,Breakfast,Chapathi,Chutney,162,55.72,43.24,12.48,22.39,4,No,No,1069.74
+2024-04-30,Tuesday,Lunch,Rice,Raitha,166,64.04,48.54,15.5,24.2,3,No,No,2665.05
+2024-04-30,Tuesday,Dinner,Chicken Biryani,Gravy,183,62.33,53.2,9.13,14.64,5,No,No,1607.59
+2024-05-01,Wednesday,Breakfast,Bread & Jam,Sambar,195,71.56,52.5,19.06,26.64,4,No,No,1654.33
+2024-05-01,Wednesday,Lunch,Rice,Dalcha,184,58.15,47.58,10.57,18.17,3,No,No,972.32
+2024-05-01,Wednesday,Dinner,Rice,Raitha,170,73.98,65.99,7.99,10.8,5,No,No,1114.22
+2024-05-02,Thursday,Breakfast,Idli,Sambar,159,48.18,35.88,12.3,25.52,4,No,No,1701.92
+2024-05-02,Thursday,Lunch,Chapathi,Kurma,182,71.08,59.68,11.4,16.04,2,No,No,1144.86
+2024-05-02,Thursday,Dinner,Mushroom Biryani,Kootu,170,55.4,43.06,12.34,22.27,3,No,No,1314.97
+2024-05-03,Friday,Breakfast,Idly,Coffee,163,58.47,46.87,11.6,19.84,3,No,No,1458.38
+2024-05-03,Friday,Lunch,White Rice,Raitha,145,65.78,54.16,11.62,17.67,3,No,No,1462.13
+2024-05-03,Friday,Dinner,Rice,Sambar,155,68.67,64.02,4.65,6.77,2,No,No,622.0
+2024-05-04,Saturday,Breakfast,Idly,Coffee,165,59.72,49.53,10.19,17.06,5,Yes,No,1170.84
+2024-05-04,Saturday,Lunch,Rice,Sambar,188,60.22,51.79,8.43,14.0,2,Yes,No,985.91
+2024-05-04,Saturday,Dinner,Dosa,Sambar,167,61.07,51.24,9.83,16.09,3,Yes,No,1605.97
+2024-05-05,Sunday,Breakfast,Poori,Chutney,189,79.85,68.77,11.08,13.87,4,Yes,No,1980.25
+2024-05-05,Sunday,Lunch,Chapathi,Rasam,184,56.9,48.06,8.84,15.53,3,Yes,No,1429.52
+2024-05-05,Sunday,Dinner,Mushroom Biryani,Sambar,170,54.0,46.34,7.66,14.19,4,Yes,No,692.15
+2024-05-06,Monday,Breakfast,Pongal,Sambar,207,73.24,49.0,24.24,33.1,3,No,No,2198.66
+2024-05-06,Monday,Lunch,Rice,Rasam,189,64.95,45.48,19.47,29.97,3,No,No,2106.18
+2024-05-06,Monday,Dinner,Dosa,Kootu,145,56.53,53.7,2.83,5.0,3,No,No,323.44
+2024-05-07,Tuesday,Breakfast,Dosa,Coffee,164,63.91,51.58,12.33,19.3,5,No,No,1609.57
+2024-05-07,Tuesday,Lunch,Parota,Kootu,191,54.48,48.8,5.68,10.43,4,No,No,506.83
+2024-05-07,Tuesday,Dinner,Chicken Biryani,Sambar,131,84.99,64.96,20.03,23.57,3,No,No,2156.59
+2024-05-08,Wednesday,Breakfast,Dosa,Coffee,145,77.79,65.48,12.31,15.82,5,No,No,1769.09
+2024-05-08,Wednesday,Lunch,Parota,Dalcha,130,54.17,45.42,8.75,16.15,3,No,No,1348.58
+2024-05-08,Wednesday,Dinner,Chicken Biryani,Kootu,155,74.38,67.54,6.84,9.2,3,No,No,553.81
+2024-05-09,Thursday,Breakfast,Idli,Chutney,181,68.11,53.04,15.07,22.12,2,No,No,2027.8
+2024-05-09,Thursday,Lunch,Parota,Kurma,130,80.03,65.45,14.58,18.22,3,No,No,1971.98
+2024-05-09,Thursday,Dinner,Chapathi,Raitha,210,66.98,51.19,15.79,23.57,3,No,No,1329.25
+2024-05-10,Friday,Breakfast,Bread & Jam,Chutney,219,82.42,70.22,12.2,14.8,5,No,No,1232.29
+2024-05-10,Friday,Lunch,Parota,Dalcha,183,81.28,73.14,8.14,10.01,4,No,No,734.87
+2024-05-10,Friday,Dinner,Mushroom Biryani,Gravy,197,40.7,37.26,3.44,8.46,1,No,No,533.02
+2024-05-11,Saturday,Breakfast,Upma,Coffee,173,70.45,52.03,18.42,26.14,4,Yes,No,2967.04
+2024-05-11,Saturday,Lunch,Chapathi,Kootu,208,43.41,41.24,2.17,5.0,3,Yes,No,212.52
+2024-05-11,Saturday,Dinner,Dosa,Kootu,178,64.81,61.57,3.24,5.0,3,Yes,No,560.78
+2024-05-12,Sunday,Breakfast,Idly,Sambar,153,69.9,57.67,12.23,17.49,3,Yes,No,1304.7
+2024-05-12,Sunday,Lunch,Parota,Kurma,153,47.83,41.27,6.56,13.72,4,Yes,No,1096.94
+2024-05-12,Sunday,Dinner,Parota,Sambar,141,72.65,64.92,7.73,10.64,3,Yes,No,772.67
+2024-05-13,Monday,Breakfast,Bread & Jam,Coffee,177,50.24,43.97,6.27,12.48,2,No,No,1000.28
+2024-05-13,Monday,Lunch,Rice,Sambar,217,62.91,55.56,7.35,11.69,4,No,No,605.39
+2024-05-13,Monday,Dinner,Chicken Biryani,Sambar,165,62.06,49.67,12.39,19.96,4,No,No,1397.92
+2024-05-14,Tuesday,Breakfast,Idli,Coffee,168,55.54,47.43,8.11,14.6,1,No,No,1061.93
+2024-05-14,Tuesday,Lunch,Chapathi,Kurma,130,81.26,59.7,21.56,26.53,3,No,No,1973.48
+2024-05-14,Tuesday,Dinner,Chapathi,Raitha,183,69.83,44.89,24.94,35.72,5,No,No,3443.19
+2024-05-15,Wednesday,Breakfast,Idli,Sambar,176,51.16,48.6,2.56,5.0,4,No,No,316.05
+2024-05-15,Wednesday,Lunch,White Rice,Sambar,147,42.83,37.68,5.15,12.02,2,No,No,724.2
+2024-05-15,Wednesday,Dinner,Mushroom Biryani,Sambar,214,78.16,65.67,12.49,15.98,5,No,No,2122.68
+2024-05-16,Thursday,Breakfast,Bread & Jam,Sambar,180,52.25,38.51,13.74,26.3,4,No,Yes,1698.34
+2024-05-16,Thursday,Lunch,Chapathi,Dalcha,140,59.8,54.68,5.12,8.57,2,No,Yes,630.42
+2024-05-16,Thursday,Dinner,Chicken Biryani,Kootu,193,84.99,80.66,4.33,5.09,4,No,Yes,482.33
+2024-05-17,Friday,Breakfast,Upma,Sambar,166,56.56,49.67,6.89,12.18,3,No,No,900.61
+2024-05-17,Friday,Lunch,Chapathi,Dalcha,167,50.97,41.88,9.09,17.83,3,No,No,1092.98
+2024-05-17,Friday,Dinner,Parota,Kootu,161,52.03,45.61,6.42,12.34,4,No,No,595.32
+2024-05-18,Saturday,Breakfast,Pongal,Chutney,189,50.91,43.04,7.87,15.45,4,Yes,No,1162.65
+2024-05-18,Saturday,Lunch,Parota,Dalcha,130,69.91,62.97,6.94,9.92,4,Yes,No,950.16
+2024-05-18,Saturday,Dinner,Chapathi,Sambar,147,40.7,38.66,2.04,5.0,3,Yes,No,333.28
+2024-05-19,Sunday,Breakfast,Idli,Sambar,184,51.75,41.63,10.12,19.56,2,Yes,No,1604.79
+2024-05-19,Sunday,Lunch,Rice,Dalcha,165,45.74,41.17,4.57,9.99,3,Yes,No,567.5
+2024-05-19,Sunday,Dinner,Dosa,Gravy,144,59.67,47.46,12.21,20.46,3,Yes,No,1554.56
+2024-05-20,Monday,Breakfast,Idli,Coffee,195,49.15,38.96,10.19,20.73,5,No,No,1104.38
+2024-05-20,Monday,Lunch,Rice,Rasam,130,51.44,41.27,10.17,19.77,3,No,No,1645.94
+2024-05-20,Monday,Dinner,Mushroom Biryani,Gravy,178,56.47,47.11,9.36,16.58,3,No,No,1039.35
+2024-05-21,Tuesday,Breakfast,Chapathi,Chutney,202,65.11,53.87,11.24,17.27,3,No,Yes,1174.4
+2024-05-21,Tuesday,Lunch,White Rice,Sambar,154,56.46,47.08,9.38,16.61,3,No,Yes,1547.45
+2024-05-21,Tuesday,Dinner,Dosa,Rasam,176,84.99,68.33,16.66,19.6,3,No,Yes,2023.26
+2024-05-22,Wednesday,Breakfast,Chapathi,Sambar,202,57.47,54.6,2.87,5.0,3,No,No,429.45
+2024-05-22,Wednesday,Lunch,White Rice,Kootu,130,57.58,48.23,9.35,16.23,5,No,No,976.13
+2024-05-22,Wednesday,Dinner,Chicken Biryani,Dalcha,177,62.09,48.85,13.24,21.33,1,No,No,2198.42
+2024-05-23,Thursday,Breakfast,Chapathi,Coffee,183,71.07,67.21,3.86,5.43,5,No,No,619.19
+2024-05-23,Thursday,Lunch,White Rice,Sambar,175,56.7,45.29,11.41,20.12,5,No,No,1548.8
+2024-05-23,Thursday,Dinner,Parota,Kootu,173,68.91,59.89,9.02,13.09,3,No,No,841.87
+2024-05-24,Friday,Breakfast,Idli,Sambar,195,52.31,43.29,9.02,17.24,3,No,No,1225.75
+2024-05-24,Friday,Lunch,Parota,Kootu,178,67.02,51.82,15.2,22.68,3,No,No,2147.23
+2024-05-24,Friday,Dinner,Parota,Gravy,160,51.0,44.27,6.73,13.19,4,No,No,1148.71
+2024-05-25,Saturday,Breakfast,Dosa,Coffee,194,51.55,40.56,10.99,21.32,5,Yes,No,1400.87
+2024-05-25,Saturday,Lunch,Chapathi,Kootu,177,84.99,77.15,7.84,9.22,2,Yes,No,1285.65
+2024-05-25,Saturday,Dinner,Parota,Kootu,130,84.99,69.51,15.48,18.21,3,Yes,No,2442.24
+2024-05-26,Sunday,Breakfast,Dosa,Coffee,184,49.2,32.8,16.4,33.33,4,Yes,No,2033.39
+2024-05-26,Sunday,Lunch,Chapathi,Dalcha,169,72.42,59.99,12.43,17.16,4,Yes,No,1332.14
+2024-05-26,Sunday,Dinner,Mushroom Biryani,Gravy,146,72.17,53.36,18.81,26.06,5,Yes,No,1656.37
+2024-05-27,Monday,Breakfast,Bread & Jam,Coffee,210,56.28,51.12,5.16,9.16,3,No,No,491.65
+2024-05-27,Monday,Lunch,Chapathi,Dalcha,168,77.5,73.31,4.19,5.41,5,No,No,509.03
+2024-05-27,Monday,Dinner,Chicken Biryani,Gravy,163,59.05,53.4,5.65,9.56,2,No,No,715.25
+2024-05-28,Tuesday,Breakfast,Poori,Chutney,195,63.02,58.69,4.33,6.87,2,No,No,515.04
+2024-05-28,Tuesday,Lunch,White Rice,Gravy,158,84.99,72.69,12.3,14.47,2,No,No,1451.87
+2024-05-28,Tuesday,Dinner,Parota,Dalcha,161,61.3,58.23,3.07,5.0,3,No,No,337.27
+2024-05-29,Wednesday,Breakfast,Bread & Jam,Sambar,174,70.2,48.59,21.61,30.78,5,No,No,3316.34
+2024-05-29,Wednesday,Lunch,Parota,Sambar,159,47.18,31.89,15.29,32.4,3,No,No,1558.7
+2024-05-29,Wednesday,Dinner,Chapathi,Kootu,168,64.93,53.7,11.23,17.3,3,No,No,930.99
+2024-05-30,Thursday,Breakfast,Pongal,Sambar,167,55.87,46.68,9.19,16.45,3,No,No,1106.77
+2024-05-30,Thursday,Lunch,White Rice,Sambar,148,63.89,54.63,9.26,14.5,5,No,No,1592.3
+2024-05-30,Thursday,Dinner,Dosa,Raitha,130,81.22,61.73,19.49,24.0,1,No,No,2712.8
+2024-05-31,Friday,Breakfast,Chapathi,Coffee,172,57.9,54.44,3.46,5.97,3,No,No,425.1
+2024-05-31,Friday,Lunch,Parota,Gravy,138,84.99,66.26,18.73,22.04,5,No,No,1592.58
+2024-05-31,Friday,Dinner,Chapathi,Sambar,187,48.8,42.61,6.19,12.68,4,No,No,626.22
+2024-06-01,Saturday,Breakfast,Upma,Sambar,155,70.4,61.35,9.05,12.86,3,Yes,No,1067.11
+2024-06-01,Saturday,Lunch,Parota,Raitha,184,68.55,60.44,8.11,11.83,4,Yes,No,1325.91
+2024-06-01,Saturday,Dinner,Chicken Biryani,Sambar,138,74.28,61.04,13.24,17.82,3,Yes,No,2050.91
+2024-06-02,Sunday,Breakfast,Poori,Coffee,185,47.75,37.37,10.38,21.74,3,Yes,No,901.63
+2024-06-02,Sunday,Lunch,Rice,Kootu,153,76.88,69.45,7.43,9.66,2,Yes,No,1299.96
+2024-06-02,Sunday,Dinner,Mushroom Biryani,Gravy,130,74.13,69.8,4.33,5.84,5,Yes,No,355.22
+2024-06-03,Monday,Breakfast,Bread & Jam,Sambar,138,81.74,66.78,14.96,18.3,3,No,No,2198.31
+2024-06-03,Monday,Lunch,Chapathi,Kurma,152,67.92,57.13,10.79,15.88,4,No,No,1617.92
+2024-06-03,Monday,Dinner,Dosa,Kootu,171,67.48,58.23,9.25,13.71,3,No,No,1300.45
+2024-06-04,Tuesday,Breakfast,Dosa,Coffee,185,42.46,39.73,2.73,6.42,4,No,No,442.07
+2024-06-04,Tuesday,Lunch,Chapathi,Dalcha,171,59.89,50.17,9.72,16.23,4,No,No,1340.08
+2024-06-04,Tuesday,Dinner,Parota,Dalcha,153,53.92,44.6,9.32,17.28,2,No,No,1376.89
+2024-06-05,Wednesday,Breakfast,Bread & Jam,Coffee,187,42.55,32.11,10.44,24.54,4,No,No,1042.26
+2024-06-05,Wednesday,Lunch,Chapathi,Kootu,173,75.96,55.72,20.24,26.65,4,No,No,3030.32
+2024-06-05,Wednesday,Dinner,Chicken Biryani,Rasam,130,46.6,40.99,5.61,12.04,3,No,No,832.67
+2024-06-06,Thursday,Breakfast,Upma,Chutney,189,53.81,44.06,9.75,18.12,3,No,No,1118.52
+2024-06-06,Thursday,Lunch,Chapathi,Raitha,151,43.04,38.62,4.42,10.27,2,No,No,517.39
+2024-06-06,Thursday,Dinner,Parota,Raitha,141,80.67,72.64,8.03,9.96,5,No,No,1324.61
+2024-06-07,Friday,Breakfast,Chapathi,Chutney,188,64.31,57.78,6.53,10.16,4,No,No,758.91
+2024-06-07,Friday,Lunch,Rice,Rasam,151,64.11,43.39,20.72,32.32,3,No,No,1974.6
+2024-06-07,Friday,Dinner,Dosa,Sambar,199,55.02,46.32,8.7,15.81,5,No,No,1149.92
+2024-06-08,Saturday,Breakfast,Chapathi,Sambar,166,83.07,66.38,16.69,20.09,3,Yes,No,2870.04
+2024-06-08,Saturday,Lunch,Chapathi,Gravy,182,75.83,62.14,13.69,18.05,2,Yes,No,1691.5
+2024-06-08,Saturday,Dinner,Chicken Biryani,Sambar,148,61.67,53.31,8.36,13.55,4,Yes,No,1380.83
+2024-06-09,Sunday,Breakfast,Chapathi,Chutney,182,46.78,38.55,8.23,17.59,4,Yes,No,859.1
+2024-06-09,Sunday,Lunch,Parota,Gravy,181,77.32,62.33,14.99,19.39,4,Yes,No,2114.09
+2024-06-09,Sunday,Dinner,Chapathi,Gravy,166,41.03,34.15,6.88,16.78,4,Yes,No,570.15
+2024-06-10,Monday,Breakfast,Dosa,Sambar,184,47.46,43.44,4.02,8.46,5,No,No,464.24
+2024-06-10,Monday,Lunch,Chapathi,Dalcha,165,71.81,60.11,11.7,16.29,3,No,No,1263.2
+2024-06-10,Monday,Dinner,Mushroom Biryani,Raitha,193,57.75,48.14,9.61,16.64,3,No,No,778.56
+2024-06-11,Tuesday,Breakfast,Bread & Jam,Chutney,170,58.61,47.83,10.78,18.39,3,No,No,1300.53
+2024-06-11,Tuesday,Lunch,Parota,Sambar,198,50.1,42.62,7.48,14.93,3,No,No,954.52
+2024-06-11,Tuesday,Dinner,Chicken Biryani,Sambar,207,68.16,52.74,15.42,22.63,2,No,No,2456.3
+2024-06-12,Wednesday,Breakfast,Dosa,Chutney,184,72.43,59.89,12.54,17.32,5,No,No,1870.7
+2024-06-12,Wednesday,Lunch,Parota,Dalcha,153,81.84,56.75,25.09,30.66,3,No,No,3466.32
+2024-06-12,Wednesday,Dinner,Parota,Kootu,155,84.99,62.78,22.21,26.13,3,No,No,2955.98
+2024-06-13,Thursday,Breakfast,Chapathi,Sambar,171,58.93,55.13,3.8,6.45,3,No,No,437.69
+2024-06-13,Thursday,Lunch,Rice,Raitha,140,51.84,43.6,8.24,15.9,4,No,No,911.86
+2024-06-13,Thursday,Dinner,Chapathi,Raitha,210,50.71,39.39,11.32,22.32,3,No,No,1722.09
+2024-06-14,Friday,Breakfast,Pongal,Coffee,178,69.96,64.27,5.69,8.14,4,No,No,996.25
+2024-06-14,Friday,Lunch,Parota,Gravy,170,69.21,56.79,12.42,17.95,5,No,No,1262.35
+2024-06-14,Friday,Dinner,Rice,Rasam,150,57.53,50.6,6.93,12.05,3,No,No,1056.54
+2024-06-15,Saturday,Breakfast,Bread & Jam,Sambar,166,75.89,56.52,19.37,25.52,3,Yes,No,1744.32
+2024-06-15,Saturday,Lunch,Rice,Gravy,145,68.92,61.6,7.32,10.62,4,Yes,No,752.12
+2024-06-15,Saturday,Dinner,Rice,Gravy,173,43.15,32.83,10.32,23.92,5,Yes,No,840.2
+2024-06-16,Sunday,Breakfast,Dosa,Chutney,167,57.71,47.97,9.74,16.87,4,Yes,No,1728.16
+2024-06-16,Sunday,Lunch,Parota,Raitha,183,84.99,73.94,11.05,13.0,3,Yes,No,1927.22
+2024-06-16,Sunday,Dinner,Rice,Sambar,130,54.61,47.06,7.55,13.82,5,Yes,No,1262.9
+2024-06-17,Monday,Breakfast,Pongal,Coffee,169,64.76,54.03,10.73,16.57,5,No,No,1331.02
+2024-06-17,Monday,Lunch,Parota,Raitha,219,55.11,47.93,7.18,13.02,4,No,No,755.68
+2024-06-17,Monday,Dinner,Parota,Dalcha,186,84.99,68.2,16.79,19.76,3,No,No,2723.53
+2024-06-18,Tuesday,Breakfast,Poori,Coffee,190,74.96,57.76,17.2,22.95,4,No,No,2458.65
+2024-06-18,Tuesday,Lunch,Chapathi,Raitha,194,78.54,59.01,19.53,24.86,4,No,No,1853.78
+2024-06-18,Tuesday,Dinner,Chicken Biryani,Rasam,163,67.43,51.42,16.01,23.74,3,No,No,2872.06
+2024-06-19,Wednesday,Breakfast,Bread & Jam,Chutney,186,57.64,47.89,9.75,16.91,5,No,No,1371.16
+2024-06-19,Wednesday,Lunch,Parota,Gravy,171,63.06,58.32,4.74,7.51,4,No,No,559.5
+2024-06-19,Wednesday,Dinner,Parota,Sambar,185,84.99,73.04,11.95,14.06,4,No,No,1983.9
+2024-06-20,Thursday,Breakfast,Idly,Coffee,184,80.36,67.53,12.83,15.97,4,No,No,1103.68
+2024-06-20,Thursday,Lunch,Chapathi,Rasam,182,65.0,56.36,8.64,13.29,4,No,No,1231.64
+2024-06-20,Thursday,Dinner,Mushroom Biryani,Gravy,197,50.3,41.81,8.49,16.88,3,No,No,748.13
+2024-06-21,Friday,Breakfast,Upma,Sambar,202,44.62,39.07,5.55,12.44,4,No,No,530.88
+2024-06-21,Friday,Lunch,Parota,Gravy,206,61.52,53.77,7.75,12.6,5,No,No,1154.26
+2024-06-21,Friday,Dinner,Chapathi,Kootu,130,40.7,33.03,7.67,18.84,3,No,No,638.63
+2024-06-22,Saturday,Breakfast,Idly,Chutney,159,70.34,58.7,11.64,16.55,3,Yes,No,1931.78
+2024-06-22,Saturday,Lunch,Chapathi,Kootu,133,74.45,60.88,13.57,18.23,3,Yes,No,1402.36
+2024-06-22,Saturday,Dinner,Rice,Kootu,218,49.66,47.18,2.48,5.0,3,Yes,No,394.63
+2024-06-23,Sunday,Breakfast,Idly,Chutney,178,64.98,56.62,8.36,12.86,4,Yes,No,834.18
+2024-06-23,Sunday,Lunch,Rice,Gravy,134,82.32,71.12,11.2,13.6,4,Yes,No,1147.79
+2024-06-23,Sunday,Dinner,Chicken Biryani,Raitha,177,71.96,59.24,12.72,17.67,4,Yes,No,2069.07
+2024-06-24,Monday,Breakfast,Dosa,Sambar,191,77.5,63.4,14.1,18.19,4,No,No,1561.73
+2024-06-24,Monday,Lunch,Chapathi,Rasam,164,82.27,72.53,9.74,11.84,5,No,No,900.32
+2024-06-24,Monday,Dinner,Chapathi,Rasam,167,44.4,36.92,7.48,16.85,3,No,No,899.48
+2024-06-25,Tuesday,Breakfast,Poori,Sambar,195,54.65,47.38,7.27,13.3,2,No,No,899.85
+2024-06-25,Tuesday,Lunch,Chapathi,Raitha,155,40.7,38.22,2.48,6.09,4,No,No,380.56
+2024-06-25,Tuesday,Dinner,Dosa,Rasam,189,71.5,64.46,7.04,9.85,3,No,No,627.49
+2024-06-26,Wednesday,Breakfast,Dosa,Chutney,179,48.82,35.08,13.74,28.15,4,No,No,1127.7
+2024-06-26,Wednesday,Lunch,Rice,Sambar,161,62.79,51.85,10.94,17.43,1,No,No,919.21
+2024-06-26,Wednesday,Dinner,Parota,Sambar,161,55.33,50.0,5.33,9.63,3,No,No,703.01
+2024-06-27,Thursday,Breakfast,Chapathi,Coffee,214,69.57,60.99,8.58,12.34,4,No,No,1188.61
+2024-06-27,Thursday,Lunch,Parota,Gravy,202,75.16,62.77,12.39,16.49,3,No,No,1573.54
+2024-06-27,Thursday,Dinner,Chicken Biryani,Gravy,187,71.03,55.58,15.45,21.75,4,No,No,1732.04
+2024-06-28,Friday,Breakfast,Dosa,Chutney,199,56.01,41.04,14.97,26.73,4,No,No,2236.03
+2024-06-28,Friday,Lunch,White Rice,Sambar,219,52.93,38.59,14.34,27.1,4,No,No,2502.61
+2024-06-28,Friday,Dinner,Chapathi,Sambar,150,58.22,50.08,8.14,13.98,4,No,No,722.88
+2024-06-29,Saturday,Breakfast,Poori,Chutney,189,55.56,47.5,8.06,14.51,5,Yes,No,1267.47
+2024-06-29,Saturday,Lunch,Parota,Sambar,210,68.44,58.61,9.83,14.36,3,Yes,No,1640.99
+2024-06-29,Saturday,Dinner,Rice,Sambar,184,50.35,44.12,6.23,12.38,2,Yes,No,532.17
+2024-06-30,Sunday,Breakfast,Chapathi,Coffee,187,69.64,61.97,7.67,11.01,5,Yes,No,995.94
+2024-06-30,Sunday,Lunch,Rice,Gravy,135,42.25,35.68,6.57,15.54,4,Yes,No,659.34
+2024-06-30,Sunday,Dinner,Dosa,Dalcha,214,58.59,46.33,12.26,20.93,3,Yes,No,1517.93
+2024-07-01,Monday,Breakfast,Bread & Jam,Chutney,175,72.37,56.69,15.68,21.67,2,No,No,2780.29
+2024-07-01,Monday,Lunch,White Rice,Dalcha,204,81.44,71.54,9.9,12.16,4,No,No,948.79
+2024-07-01,Monday,Dinner,Mushroom Biryani,Raitha,181,69.09,60.45,8.64,12.51,3,No,No,1043.7
+2024-07-02,Tuesday,Breakfast,Pongal,Sambar,178,75.7,59.92,15.78,20.84,3,No,No,1447.76
+2024-07-02,Tuesday,Lunch,Chapathi,Dalcha,186,40.7,31.18,9.52,23.39,2,No,No,1649.49
+2024-07-02,Tuesday,Dinner,Parota,Dalcha,158,48.94,45.15,3.79,7.75,5,No,No,570.55
+2024-07-03,Wednesday,Breakfast,Pongal,Sambar,170,66.17,55.36,10.81,16.34,4,No,No,1128.27
+2024-07-03,Wednesday,Lunch,Rice,Kootu,168,44.75,34.72,10.03,22.42,3,No,No,993.58
+2024-07-03,Wednesday,Dinner,Parota,Sambar,130,59.04,43.91,15.13,25.63,4,No,No,1316.02
+2024-07-04,Thursday,Breakfast,Poori,Sambar,172,58.15,49.87,8.28,14.24,5,No,No,1082.81
+2024-07-04,Thursday,Lunch,Parota,Kootu,176,68.35,52.88,15.47,22.64,4,No,No,2360.8
+2024-07-04,Thursday,Dinner,Rice,Dalcha,161,62.42,52.7,9.72,15.57,3,No,No,922.03
+2024-07-05,Friday,Breakfast,Upma,Sambar,193,62.78,48.79,13.99,22.28,3,No,No,1891.33
+2024-07-05,Friday,Lunch,Rice,Rasam,168,40.7,31.78,8.92,21.91,4,No,No,1545.7
+2024-07-05,Friday,Dinner,Parota,Gravy,195,40.7,28.74,11.96,29.38,3,No,No,1242.41
+2024-07-06,Saturday,Breakfast,Idli,Chutney,201,50.19,40.47,9.72,19.36,2,Yes,No,1176.87
+2024-07-06,Saturday,Lunch,Parota,Sambar,150,84.99,74.02,10.97,12.91,4,Yes,No,1396.45
+2024-07-06,Saturday,Dinner,Dosa,Gravy,192,72.52,61.65,10.87,14.99,4,Yes,No,1944.01
+2024-07-07,Sunday,Breakfast,Idli,Coffee,219,61.51,51.53,9.98,16.23,5,Yes,No,835.35
+2024-07-07,Sunday,Lunch,Parota,Raitha,195,78.78,64.47,14.31,18.16,2,Yes,No,2395.77
+2024-07-07,Sunday,Dinner,Parota,Raitha,212,48.55,40.8,7.75,15.97,3,Yes,No,1027.61
+2024-07-08,Monday,Breakfast,Pongal,Coffee,178,65.97,53.34,12.63,19.14,4,No,No,1528.2
+2024-07-08,Monday,Lunch,Chapathi,Gravy,208,68.67,58.66,10.01,14.57,4,No,No,1270.76
+2024-07-08,Monday,Dinner,Parota,Kootu,200,47.36,37.96,9.4,19.85,4,No,No,1337.86
+2024-07-09,Tuesday,Breakfast,Upma,Sambar,173,78.04,65.9,12.14,15.55,4,No,No,1370.08
+2024-07-09,Tuesday,Lunch,Parota,Kootu,162,62.64,56.89,5.75,9.18,2,No,No,820.41
+2024-07-09,Tuesday,Dinner,Rice,Raitha,211,52.92,47.79,5.13,9.69,1,No,No,687.94
+2024-07-10,Wednesday,Breakfast,Dosa,Coffee,166,46.92,33.21,13.71,29.21,5,No,No,2035.11
+2024-07-10,Wednesday,Lunch,Parota,Raitha,149,84.99,66.01,18.98,22.33,3,No,No,2935.76
+2024-07-10,Wednesday,Dinner,Dosa,Raitha,130,84.99,78.91,6.08,7.15,2,No,No,948.7
+2024-07-11,Thursday,Breakfast,Poori,Coffee,199,84.99,61.84,23.15,27.24,4,No,No,3458.61
+2024-07-11,Thursday,Lunch,White Rice,Gravy,181,74.18,58.66,15.52,20.92,4,No,No,1745.03
+2024-07-11,Thursday,Dinner,Parota,Gravy,171,64.37,57.15,7.22,11.21,3,No,No,836.41
+2024-07-12,Friday,Breakfast,Pongal,Coffee,145,61.04,55.45,5.59,9.16,2,No,No,677.54
+2024-07-12,Friday,Lunch,Parota,Dalcha,171,81.6,63.71,17.89,21.93,2,No,No,1744.4
+2024-07-12,Friday,Dinner,Parota,Rasam,140,79.02,71.32,7.7,9.75,3,No,No,1142.01
+2024-07-13,Saturday,Breakfast,Dosa,Sambar,190,51.01,43.1,7.91,15.5,2,Yes,No,997.57
+2024-07-13,Saturday,Lunch,White Rice,Kootu,151,66.83,63.49,3.34,5.0,4,Yes,No,352.48
+2024-07-13,Saturday,Dinner,Chapathi,Kootu,167,73.35,62.01,11.34,15.46,5,Yes,No,1434.8
+2024-07-14,Sunday,Breakfast,Idli,Chutney,181,57.23,48.28,8.95,15.63,4,Yes,No,782.11
+2024-07-14,Sunday,Lunch,Parota,Rasam,167,62.98,56.89,6.09,9.67,3,Yes,No,669.38
+2024-07-14,Sunday,Dinner,Chapathi,Gravy,130,84.99,79.82,5.17,6.08,3,Yes,No,542.9
+2024-07-15,Monday,Breakfast,Idly,Coffee,165,72.5,62.02,10.48,14.45,5,No,No,1732.7
+2024-07-15,Monday,Lunch,Chapathi,Dalcha,149,66.27,59.09,7.18,10.83,5,No,No,848.22
+2024-07-15,Monday,Dinner,Dosa,Sambar,135,69.81,55.79,14.02,20.08,4,No,No,1536.41
+2024-07-16,Tuesday,Breakfast,Upma,Sambar,175,60.68,51.56,9.12,15.03,3,No,Yes,1486.59
+2024-07-16,Tuesday,Lunch,White Rice,Dalcha,191,84.99,75.99,9.0,10.59,2,No,Yes,727.29
+2024-07-16,Tuesday,Dinner,Chapathi,Gravy,165,84.99,77.43,7.56,8.89,5,No,Yes,1168.15
+2024-07-17,Wednesday,Breakfast,Bread & Jam,Chutney,212,55.8,44.07,11.73,21.03,5,No,No,1351.67
+2024-07-17,Wednesday,Lunch,Rice,Rasam,156,59.62,52.21,7.41,12.43,2,No,No,778.51
+2024-07-17,Wednesday,Dinner,Dosa,Kootu,150,47.42,39.71,7.71,16.25,3,No,No,691.71
+2024-07-18,Thursday,Breakfast,Poori,Chutney,183,44.24,36.62,7.62,17.22,4,No,Yes,1210.52
+2024-07-18,Thursday,Lunch,Rice,Raitha,130,67.58,52.79,14.79,21.88,2,No,Yes,1722.83
+2024-07-18,Thursday,Dinner,Chapathi,Kootu,214,71.4,64.6,6.8,9.52,3,No,Yes,1162.55
+2024-07-19,Friday,Breakfast,Idli,Chutney,190,63.05,49.94,13.11,20.8,3,No,No,1312.04
+2024-07-19,Friday,Lunch,Chapathi,Kootu,171,42.94,36.32,6.62,15.41,2,No,No,861.79
+2024-07-19,Friday,Dinner,Parota,Sambar,147,83.33,64.16,19.17,23.01,4,No,No,1849.03
+2024-07-20,Saturday,Breakfast,Idly,Sambar,157,58.53,44.52,14.01,23.94,4,Yes,No,1595.34
+2024-07-20,Saturday,Lunch,Rice,Kootu,219,67.84,57.44,10.4,15.33,3,Yes,No,1833.41
+2024-07-20,Saturday,Dinner,Dosa,Kootu,171,63.06,51.36,11.7,18.56,4,Yes,No,2066.81
+2024-07-21,Sunday,Breakfast,Idli,Coffee,163,46.83,44.49,2.34,5.0,4,Yes,No,280.19
+2024-07-21,Sunday,Lunch,White Rice,Gravy,138,40.7,33.96,6.74,16.57,5,Yes,No,1072.12
+2024-07-21,Sunday,Dinner,Parota,Sambar,167,77.53,66.25,11.28,14.55,3,Yes,No,1507.65
+2024-07-22,Monday,Breakfast,Upma,Chutney,197,58.83,47.81,11.02,18.73,4,No,No,1622.52
+2024-07-22,Monday,Lunch,White Rice,Rasam,149,76.09,64.67,11.42,15.01,3,No,No,1987.41
+2024-07-22,Monday,Dinner,Chicken Biryani,Rasam,182,52.17,43.71,8.46,16.21,3,No,No,874.61
+2024-07-23,Tuesday,Breakfast,Bread & Jam,Chutney,200,67.65,56.49,11.16,16.5,4,No,No,1519.33
+2024-07-23,Tuesday,Lunch,Parota,Rasam,202,70.11,58.77,11.34,16.18,2,No,No,978.89
+2024-07-23,Tuesday,Dinner,Parota,Raitha,138,60.83,53.45,7.38,12.13,3,No,No,813.42
+2024-07-24,Wednesday,Breakfast,Dosa,Sambar,180,68.28,57.25,11.03,16.16,4,No,No,1926.13
+2024-07-24,Wednesday,Lunch,Rice,Dalcha,168,40.7,36.56,4.14,10.17,3,No,No,379.27
+2024-07-24,Wednesday,Dinner,Parota,Sambar,134,74.05,54.93,19.12,25.82,5,No,No,1788.99
+2024-07-25,Thursday,Breakfast,Upma,Chutney,175,79.36,65.21,14.15,17.83,3,No,No,2183.54
+2024-07-25,Thursday,Lunch,Rice,Sambar,150,58.26,50.3,7.96,13.66,3,No,No,1227.65
+2024-07-25,Thursday,Dinner,Parota,Rasam,172,65.33,53.03,12.3,18.82,5,No,No,1789.55
+2024-07-26,Friday,Breakfast,Poori,Chutney,197,45.06,42.81,2.25,5.0,4,No,No,394.09
+2024-07-26,Friday,Lunch,Parota,Sambar,131,59.33,54.16,5.17,8.71,2,No,No,605.16
+2024-07-26,Friday,Dinner,Chapathi,Raitha,183,76.37,66.95,9.42,12.34,1,No,No,1649.02
+2024-07-27,Saturday,Breakfast,Idli,Coffee,168,66.69,63.36,3.33,5.0,4,Yes,No,388.72
+2024-07-27,Saturday,Lunch,Rice,Raitha,166,70.41,59.94,10.47,14.87,2,Yes,No,1254.45
+2024-07-27,Saturday,Dinner,Parota,Raitha,200,62.97,54.24,8.73,13.86,2,Yes,No,1526.89
+2024-07-28,Sunday,Breakfast,Poori,Coffee,170,51.98,45.03,6.95,13.38,5,Yes,No,1001.98
+2024-07-28,Sunday,Lunch,Rice,Kurma,131,40.7,31.16,9.54,23.43,3,Yes,No,1513.8
+2024-07-28,Sunday,Dinner,Mushroom Biryani,Raitha,149,80.47,72.29,8.18,10.16,5,Yes,No,1298.15
+2024-07-29,Monday,Breakfast,Bread & Jam,Coffee,192,56.55,37.81,18.74,33.13,3,No,No,2537.79
+2024-07-29,Monday,Lunch,Rice,Kootu,185,66.55,50.35,16.2,24.35,5,No,No,1828.27
+2024-07-29,Monday,Dinner,Chicken Biryani,Sambar,169,54.29,43.99,10.3,18.97,3,No,No,1751.55
+2024-07-30,Tuesday,Breakfast,Pongal,Chutney,218,63.75,54.88,8.87,13.91,4,No,No,837.94
+2024-07-30,Tuesday,Lunch,Rice,Raitha,132,49.04,37.41,11.63,23.71,3,No,No,1221.91
+2024-07-30,Tuesday,Dinner,Chicken Biryani,Gravy,139,73.12,55.86,17.26,23.61,4,No,No,2521.79
+2024-07-31,Wednesday,Breakfast,Bread & Jam,Chutney,198,53.45,50.78,2.67,5.0,5,No,Yes,424.53
+2024-07-31,Wednesday,Lunch,Rice,Gravy,158,58.97,45.69,13.28,22.52,4,No,Yes,1492.37
+2024-07-31,Wednesday,Dinner,Dosa,Dalcha,180,84.99,76.56,8.43,9.92,4,No,Yes,718.57
+2024-08-01,Thursday,Breakfast,Chapathi,Sambar,180,65.27,46.77,18.5,28.34,4,No,No,2859.48
+2024-08-01,Thursday,Lunch,White Rice,Sambar,180,77.2,66.54,10.66,13.81,2,No,No,1682.17
+2024-08-01,Thursday,Dinner,Rice,Raitha,139,40.7,28.82,11.88,29.18,2,No,No,1548.96
+2024-08-02,Friday,Breakfast,Dosa,Sambar,174,58.99,47.76,11.23,19.04,4,No,No,1918.93
+2024-08-02,Friday,Lunch,White Rice,Raitha,188,54.39,46.2,8.19,15.06,4,No,No,1182.1
+2024-08-02,Friday,Dinner,Parota,Dalcha,161,84.99,68.7,16.29,19.17,4,No,No,2929.9
+2024-08-03,Saturday,Breakfast,Chapathi,Coffee,192,75.71,63.54,12.17,16.07,2,Yes,No,1570.26
+2024-08-03,Saturday,Lunch,Chapathi,Dalcha,176,53.45,47.69,5.76,10.77,4,Yes,No,978.78
+2024-08-03,Saturday,Dinner,Mushroom Biryani,Sambar,202,65.6,55.1,10.5,16.0,5,Yes,No,995.75
+2024-08-04,Sunday,Breakfast,Idli,Sambar,184,84.99,68.84,16.15,19.0,2,Yes,No,2237.36
+2024-08-04,Sunday,Lunch,Chapathi,Sambar,186,67.68,52.6,15.08,22.28,4,Yes,No,2706.3
+2024-08-04,Sunday,Dinner,Parota,Raitha,164,47.41,41.39,6.02,12.69,3,Yes,No,785.94
+2024-08-05,Monday,Breakfast,Bread & Jam,Sambar,167,68.96,48.67,20.29,29.42,4,No,No,1855.35
+2024-08-05,Monday,Lunch,Rice,Sambar,136,68.55,52.31,16.24,23.69,3,No,No,2032.53
+2024-08-05,Monday,Dinner,Parota,Dalcha,164,65.5,58.29,7.21,11.01,4,No,No,821.17
+2024-08-06,Tuesday,Breakfast,Upma,Sambar,176,67.01,60.36,6.65,9.93,3,No,No,595.23
+2024-08-06,Tuesday,Lunch,Chapathi,Kurma,185,57.29,41.8,15.49,27.04,3,No,No,2269.45
+2024-08-06,Tuesday,Dinner,Parota,Raitha,174,78.9,73.41,5.49,6.96,2,No,No,816.26
+2024-08-07,Wednesday,Breakfast,Upma,Coffee,149,76.73,67.15,9.58,12.49,5,No,No,848.18
+2024-08-07,Wednesday,Lunch,Chapathi,Kootu,152,64.97,48.16,16.81,25.87,5,No,No,2596.45
+2024-08-07,Wednesday,Dinner,Chicken Biryani,Rasam,219,82.93,64.2,18.73,22.58,4,No,No,1742.11
+2024-08-08,Thursday,Breakfast,Idly,Sambar,194,55.82,49.98,5.84,10.46,4,No,No,795.22
+2024-08-08,Thursday,Lunch,Parota,Kootu,162,56.18,44.65,11.53,20.52,4,No,No,1330.1
+2024-08-08,Thursday,Dinner,Chicken Biryani,Sambar,170,84.99,77.57,7.42,8.73,3,No,No,1273.16
+2024-08-09,Friday,Breakfast,Bread & Jam,Coffee,165,40.7,34.16,6.54,16.07,3,No,No,753.18
+2024-08-09,Friday,Lunch,Rice,Kootu,205,71.12,64.27,6.85,9.63,5,No,No,997.86
+2024-08-09,Friday,Dinner,Rice,Sambar,201,73.79,63.03,10.76,14.58,2,No,No,977.24
+2024-08-10,Saturday,Breakfast,Bread & Jam,Sambar,171,74.73,53.02,21.71,29.05,5,Yes,No,2341.57
+2024-08-10,Saturday,Lunch,White Rice,Dalcha,154,47.0,39.95,7.05,15.01,2,Yes,No,1159.83
+2024-08-10,Saturday,Dinner,Dosa,Sambar,177,63.13,56.15,6.98,11.05,2,Yes,No,1206.9
+2024-08-11,Sunday,Breakfast,Dosa,Sambar,189,56.04,52.8,3.24,5.78,1,Yes,Yes,347.74
+2024-08-11,Sunday,Lunch,Rice,Kootu,166,84.99,64.06,20.93,24.63,3,Yes,Yes,2409.09
+2024-08-11,Sunday,Dinner,Dosa,Dalcha,151,72.13,66.61,5.52,7.65,4,Yes,Yes,520.67
+2024-08-12,Monday,Breakfast,Poori,Coffee,194,76.32,64.16,12.16,15.93,3,No,No,1873.82
+2024-08-12,Monday,Lunch,Rice,Sambar,144,51.03,43.54,7.49,14.68,4,No,No,1158.04
+2024-08-12,Monday,Dinner,Chapathi,Gravy,193,53.56,39.86,13.7,25.57,3,No,No,1671.17
+2024-08-13,Tuesday,Breakfast,Idly,Coffee,178,53.56,50.88,2.68,5.0,4,No,No,407.79
+2024-08-13,Tuesday,Lunch,White Rice,Rasam,185,58.55,48.87,9.68,16.54,4,No,No,925.0
+2024-08-13,Tuesday,Dinner,Parota,Kootu,130,57.56,45.41,12.15,21.11,2,No,No,1071.12
+2024-08-14,Wednesday,Breakfast,Upma,Sambar,185,46.54,37.12,9.42,20.25,4,No,No,1325.47
+2024-08-14,Wednesday,Lunch,White Rice,Gravy,130,78.47,69.47,9.0,11.47,3,No,No,914.01
