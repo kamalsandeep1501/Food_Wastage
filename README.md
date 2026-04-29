@@ -56,11 +56,11 @@ This project is powered by **Streamlit**, providing a clean and interactive UI s
 
 ## 📂 Project Structure
 Hostel-Food-Waste-Analytics/
-│
-├── main.py # Streamlit Dashboard
-├── Hostel_Food_Waste_Analysis.ipynb # Data Cleaning & EDA
-├── hostel_food_dirty_10pct.csv # Dataset
-└── README.md # Documentation
+
+- main.py # Streamlit Dashboard
+-  Hostel_Food_Waste_Analysis.ipynb # Data Cleaning & EDA
+- hostel_food_dirty_10pct.csv # Dataset
+
 
 
 ---
